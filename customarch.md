@@ -133,9 +133,9 @@ Server = file:///ABSOLUTE/PATH/TO/REPO
 **build the iso!**
 make a "building" folder. this folder is only used for temporary files made while the tool is building.
 ```bash
-sudo mkarchiso -v -w PATH/TO/TEMP/BUILDING -o PATH/TO/OUTPUT PATH/TO/WORK
+mkarchiso -v -w PATH/TO/TEMP/BUILDING -o PATH/TO/OUTPUT PATH/TO/WORK
 ```
-- *explanation:* `mkarchiso` is a command installed alongside `archiso`. this is the actual building tool.
+- *explanation:* `mkarchiso` is a command installed alongside `archiso`. this is the actual building tool. **do not run this command as sudo. it causes issues down the line.**
 	+ `-v` - verbose output. this means it tells you what it's doing, which is useful for catching errors.
 	+ `-w` - working directory. this one is a little confusing, cause I called our archiso folder our "WORK" folder. this `-w` points to the temp building folder I was talking about. **you can set the command to auto-delete this folder by adding the `-r` flag.**
 	+ `-o` output directory. where you'll find your `.iso` file when it's done building.
