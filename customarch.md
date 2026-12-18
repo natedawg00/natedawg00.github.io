@@ -152,7 +152,7 @@ consider `linux-lts` for older machines (like the macbook).
 - change bootloader entry `WORK/efiboot/loader/entries/01-archiso-linux.conf`
 	+ `vmlinuz-linux`   ->   `vmlinuz-linux-lts`
 	+ `initramfs-linux.img`   ->   `initramfs-linux-lts.img`
-- change syslinux bootloader entry(ies) `WORK/syslinux/{archiso_tail.cfg,archiso_pxe-linux.cfg}`
+- change syslinux bootloader entry(ies) `WORK/syslinux/{archiso_pxe-linux.cfg,archiso_sys-linux.cfg}`
 	+ `vmlinuz-linux`   ->   `vmlinuz-linux-lts`
 	+ `initramfs-linux.img`   ->   `initramfs-linux-lts.img`
 - also check if there's a `WORK/grub/grub.cfg`. there may be another set of vmlinuz/initramfs to change to LTS.
