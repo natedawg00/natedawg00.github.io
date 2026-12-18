@@ -10,7 +10,7 @@
 	- the directory field is only needed for commands where a directory must be specified. this is just the path you want the cmd to examine/affect/whatever. 
 
 **basic navigation**
-- moving between directories is done via the `cd` command (folders are case-sensitive in linux. this is not so in windows or UNIX-based systems). there are two types of file paths:
+- moving between directories is done via the `cd` command (folders are case-sensitive in linux. this is not so in windows or ([technically](https://www.quora.com/Why-does-OS-X-choose-to-have-a-case-insensitive-file-system-instead-of-a-case-sensitive-one)) macOS). there are two types of file paths:
 	+ relative, based off your current location. 
 		* e.g. `cd Documents`   <-   this requres that your current location has a subfolder named "Documents"
 	+ absolute, based from the root directory. 
